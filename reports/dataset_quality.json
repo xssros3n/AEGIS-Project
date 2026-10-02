@@ -1,0 +1,18 @@
+{
+  "total_images": 150,
+  "valid_images": 150,
+  "invalid_images": 0,
+  "total_annotations": 233,
+  "black_balloon_annotations": 233,
+  "missing_labels": 0,
+  "invalid_labels": 0,
+  "empty_labels": 30,
+  "avg_bbox_area": "0.021181",
+  "min_bbox_area": "0.004648",
+  "max_bbox_area": "0.048333",
+  "resolution_distribution": {
+    "640x480": 150
+  },
+  "errors_count": 0,
+  "errors_sample": []
+}

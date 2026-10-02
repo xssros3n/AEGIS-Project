@@ -1,0 +1,12 @@
+{
+  "experiment": "exp_001",
+  "model": "yolo26n.pt",
+  "mode": "grayscale",
+  "epochs_completed": 100,
+  "timestamp": "2026-10-02T14:55:44.850595",
+  "metrics/precision(B)": 0.9984293193758191,
+  "metrics/recall(B)": 1.0,
+  "metrics/mAP50(B)": 0.995,
+  "metrics/mAP50-95(B)": 0.9899090909090908,
+  "fitness": 0.9899090909090908
+}

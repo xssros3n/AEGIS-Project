@@ -1,0 +1,24 @@
+{
+  "experiment_id": "exp_001",
+  "model": "yolo26n.pt",
+  "mode": "grayscale",
+  "epochs": 100,
+  "imgsz": 640,
+  "batch": 32,
+  "device": "0",
+  "patience": 25,
+  "seed": 42,
+  "dataset_yaml": "/scratch/home/ama01/data/black_balloon.yaml",
+  "timestamp": "2026-10-02T14:53:59.371105",
+  "gpu": {
+    "gpu_available": true,
+    "gpu_name": "NVIDIA L40S",
+    "gpu_memory_mb": 45460,
+    "cuda_version": "12.1",
+    "pytorch_version": "2.4.0+cu121",
+    "python_version": "3.9.25",
+    "os": "Linux-5.14.0-611.49.1.el9_7.x86_64-x86_64-with-glibc2.34",
+    "nvidia_smi_gpu": "NVIDIA L40S",
+    "nvidia_smi_vram_mb": 46068
+  }
+}
